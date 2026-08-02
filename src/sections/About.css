@@ -1,0 +1,127 @@
+/* ============================================================
+   ABOUT — Soft Minimal UI
+   ============================================================ */
+.about__grid {
+  display: grid;
+  grid-template-columns: 1.3fr 0.9fr;
+  gap: 48px;
+  align-items: start;
+}
+
+/* ── Left column: photo + text ── */
+.about__left {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.about__photo-wrap {
+  width: 160px;
+  height: 160px;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  border: 3px solid var(--border);
+  box-shadow: 0 8px 28px rgba(59,130,246,0.10);
+  flex-shrink: 0;
+}
+
+.about__photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.about__summary {
+  font-size: 16.5px;
+  line-height: 1.8;
+  color: var(--text-muted);
+}
+
+.about__summary--secondary {
+  margin-top: 14px;
+  font-size: 15.5px;
+}
+
+.about__interests {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+/* ── Quick info card ── */
+.about__quickinfo {
+  padding: 0;
+  overflow: hidden;
+}
+
+.about__quickinfo-title {
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-offset);
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+}
+
+.about__info-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.about__info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--border);
+  transition: background-color 0.18s ease;
+}
+
+.about__info-item:last-child {
+  border-bottom: none;
+}
+
+.about__info-item:hover {
+  background: var(--bg-offset);
+}
+
+.about__info-icon {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
+}
+
+.about__info-label {
+  display: block;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-faint);
+  margin-bottom: 2px;
+  font-family: var(--font-mono);
+}
+
+.about__info-value {
+  display: block;
+  font-size: 13.5px;
+  color: var(--text);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 860px) {
+  .about__grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}

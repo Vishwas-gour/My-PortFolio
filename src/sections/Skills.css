@@ -1,0 +1,77 @@
+/* ============================================================
+   SKILLS — Soft Minimal UI
+   ============================================================ */
+.skills__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(258px, 1fr));
+  gap: 20px;
+}
+
+.skills__card {
+  padding: 22px 22px 24px;
+  border-radius: var(--radius-lg);
+}
+
+.skills__card-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.skills__card-icon {
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.skills__card-title {
+  font-size: 14.5px;
+  font-weight: 700;
+}
+
+.skills__list {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.skills__item-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 5px;
+}
+
+.skills__item-name {
+  font-size: 13px;
+  color: var(--text);
+  font-weight: 600;
+}
+
+.skills__item-level {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-faint);
+}
+
+.skills__bar-track {
+  height: 5px;
+  border-radius: var(--radius-full);
+  background: var(--bg-offset);
+  overflow: hidden;
+}
+
+.skills__bar-fill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  background: linear-gradient(90deg, var(--color-primary-dim), var(--color-primary));
+}

@@ -1,0 +1,45 @@
+/* ============================================================
+   CERTIFICATIONS — Soft Minimal UI
+   ============================================================ */
+.cert__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.cert__card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 22px 24px;
+  border-radius: var(--radius-lg);
+}
+
+.cert__icon {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md);
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
+}
+
+.cert__name {
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.cert__org {
+  margin-top: 5px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.cert__year {
+  margin-left: auto;
+  flex-shrink: 0;
+}
