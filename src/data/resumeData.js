@@ -56,7 +56,6 @@ export const skills = [
     category: "Frontend",
     items: [
       { name: "React.js", level: 88 },
-      { name: "Angular 21", level: 75 },
       { name: "Redux Toolkit", level: 78 },
     ],
   },
@@ -64,8 +63,6 @@ export const skills = [
     category: "Backend",
     items: [
       { name: "Spring Boot", level: 85 },
-      { name: "Node.js", level: 72 },
-      { name: "Express.js", level: 72 },
       { name: "Spring Security (JWT)", level: 80 },
       { name: "Spring Data JPA", level: 80 },
       { name: "REST APIs", level: 88 },
@@ -75,7 +72,6 @@ export const skills = [
     category: "Database",
     items: [
       { name: "MySQL", level: 82 },
-      { name: "MongoDB", level: 74 },
       { name: "Redis", level: 65 },
     ],
   },
@@ -127,7 +123,7 @@ export const projects = [
     type: "Team Project · Internship",
     year: "2026",
     link: "https://courier.vexarocouriersolutions.com/",
-    stack: ["Angular", "Node.js", "Express.js", "MongoDB", "JWT", "Razorpay", "Velocity API"],
+    stack: ["Read", "Spring Boot", "MySQL", "JWT", "Razorpay", "Velocity API"],
     description:
       "A multi-role platform supporting Super Admin, Distributor, Merchant, and Delivery Partner workflows for digital payments and logistics.",
     features: [
@@ -135,7 +131,7 @@ export const projects = [
       "Secure JWT-based role authentication across REST APIs",
       "Razorpay integration for wallet top-ups",
       "Velocity API integration for shipment creation, courier partner integration, order tracking, and webhooks",
-      "Responsive Angular dashboards for payments, shipment tracking, and real-time transaction monitoring",
+      "Responsive React JS dashboards for payments, shipment tracking, and real-time transaction monitoring",
     ],
     responsibilities:
       "Collaborated with a development team to design and build role-based workflows, wallet operations, and third-party payment/logistics integrations.",
